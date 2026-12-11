@@ -16,7 +16,7 @@ public class App {
     	System.out.println("4: Mostrar todos los veiculos y los datos en la base de datos (sin reparaciones)");
     	System.out.println("5: borrar por id(querry de select)");
     	System.out.println("6: Salir del App");
-    	//tiene que ser usando el modelo vista controlador
+    	
     	
     	
     	
